@@ -1,1 +1,2 @@
-<img width="827" height="531" alt="Virador central" src="https://github.com/user-attachments/assets/98259753-53c3-4158-a955-fd363b3843aa" />
+
+<img width="1398" height="1080" alt="Untitled Project (12)" src="https://github.com/user-attachments/assets/ce48dfe9-cd62-401d-9c7e-61587c76bc53" />
